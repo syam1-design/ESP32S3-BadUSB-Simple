@@ -34,13 +34,7 @@ The screenshot below shows the required Arduino IDE **Tools** menu settings:
 
 Required settings:
 
-- **Board**: `ESP32S3 Dev Module`
-- **Upload Mode**: `UART0 / Hardware CDC`
-- **USB Mode**: `USB-OTG (TinyUSB)`
-- **USB CDC On Boot**: `Disabled`
-- **Port**: `COMx` — the port that appears from the UART/COM USB connection
 
-> The `COMx` port is used only for uploading. The native USB/OTG port is used for BadUSB/HID operation.
 
 ## 🚀 Setup & Upload
 
