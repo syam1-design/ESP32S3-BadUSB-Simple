@@ -42,7 +42,7 @@ Required settings:
 2. Select the board **ESP32S3 Dev Module**.
 3. Set:
    - **Upload Mode**: `UART0 / Hardware CDC`
-   - **USB Mode**: `USB-OTG (TinyUSB)`
+   - **USB Mode**: `USB-OTG (TinyUSB) (use this if ERROR)`
    - **USB CDC On Boot**: `Disabled`
 4. Connect the board to the **UART/COM port**.
 5. Select the `COMx` port that appears.
