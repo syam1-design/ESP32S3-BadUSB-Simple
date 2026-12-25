@@ -31,11 +31,11 @@ Connect the USB cable to the **native USB/OTG port** on the board, then connect 
 
 The screenshot below shows the required Arduino IDE **Tools** menu settings:
 
-![Arduino IDE Tools configuration](docs/images/arduino-ide-tools-config.png)
+
 
 Required settings:
 
-
+<img width="582" height="950" alt="Screenshot 2026-12-24 192538" src="https://github.com/user-attachments/assets/de28f55d-c077-4119-a426-0cd9d792419b" />
 
 ## 🚀 Setup & Upload
 
