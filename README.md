@@ -1,3 +1,4 @@
+<img width="582" height="950" alt="Screenshot 2026-12-24 192538" src="https://github.com/user-attachments/assets/de28f55d-c077-4119-a426-0cd9d792419b" />
 # ESP32-S3 BadUSB (Educational)
 
 ![License](https://img.shields.io/badge/license-MIT-green)
